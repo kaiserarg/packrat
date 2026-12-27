@@ -36,9 +36,9 @@ A new `SEAL` signs every browser and computer out. Chats stay connected.
 
 [Claude](https://claude.com/docs/connectors/building/authentication) offers custom connectors on all plans. For ChatGPT, OpenAI's [help page](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt) names Business, Enterprise and Edu for apps that also write, on the web. Whether Plus and Pro may write isn't clear from it. Read on 2026-12-25.
 
-## The old name
+## The name
 
-The Worker is still called `crosstie`, from before Packrat had its name, and so is its address. Another name in `wrangler.jsonc` makes a second Worker, at another address, with none of the secrets or memories of the first. The address is also in Google's sign-in settings and in every chat that is connected.
+`name` in `wrangler.jsonc` is also in the address. Another name makes a second Worker, at another address, with none of the secrets or memories of the first. The address is in Google's sign-in settings too, and in every chat that is connected.
 
 ## What it costs to run
 

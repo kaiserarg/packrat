@@ -1,7 +1,7 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	// Its name before it was Packrat. Another one means another address, without the secrets and memories. See README.md.
-	"name": "crosstie",
+	// It is also in the address. Another one makes a second Worker, without the secrets and memories of this one.
+	"name": "packrat",
 	"main": "src/index.ts",
 	"workers_dev": true,
 	// Else every version has an address of its own, to the same memories.
