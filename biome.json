@@ -1,0 +1,23 @@
+{
+	"files": {
+		"includes": ["**", "!**/dist"]
+	},
+	"formatter": {
+		"indentStyle": "tab",
+		"lineWidth": 110
+	},
+	"linter": {
+		"rules": {
+			"style": {
+				"noNonNullAssertion": "off",
+				"noDescendingSpecificity": "off"
+			},
+			"a11y": {
+				"useSemanticElements": "off"
+			},
+			"complexity": {
+				"noImportantStyles": "off"
+			}
+		}
+	}
+}
